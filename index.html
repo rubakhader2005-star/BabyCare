@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>الرئيسية | BabyCare</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="home">
+    <!-- Local icons shared across screens. -->
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Original family illustration, also used in the compact profile. -->
+      <defs>
+        <linearGradient id="hair" x2=".8" y2="1">
+          <stop stop-color="#513245"/><stop offset="1" stop-color="#2d203a"/>
+        </linearGradient>
+        <linearGradient id="robe" x2="1" y2=".4">
+          <stop stop-color="#a7424d"/><stop offset="1" stop-color="#dd705a"/>
+        </linearGradient>
+        <linearGradient id="skin" x2=".9" y2=".2">
+          <stop stop-color="#de8763"/><stop offset="1" stop-color="#ffc49c"/>
+        </linearGradient>
+        <path id="glint" d="M0-7Q.6-.6 5 0 .6.6 0 7-.6.6-5 0-.6-.6 0-7Z"/>
+        <g id="sprig">
+          <path d="M0 1Q-2-31 9-58" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path fill="currentColor" d="M1-9Q-14-11-16-29-2-23 1-9M1-17Q6-35 21-33 17-22 1-17M3-30Q-11-37-9-50 2-44 3-30M5-38Q10-51 24-52 19-41 5-38M8-53Q6-66 17-73 18-59 8-53"/>
+        </g>
+      </defs>
+      <symbol id="family" viewBox="0 0 210 160">
+        <circle cx="97" cy="103" r="91" fill="#fff2d7" opacity=".78"/>
+        <circle cx="97" cy="103" r="84" fill="none" stroke="#fffaf2" stroke-width="1.2"/>
+        <path fill="#ebb093" d="M0 116Q34 107 71 134Q131 126 207 160H0Z"/>
+        <use href="#sprig" transform="translate(168 169) rotate(12) scale(.96)" color="#b26059"/>
+        <use href="#sprig" transform="translate(165 161) rotate(-10) scale(.83)" color="#cb866f"/>
+        <use href="#sprig" transform="translate(40 134) rotate(-23) scale(1.12)" color="#c77b63"/>
+        <g fill="#aa584d">
+          <use href="#glint" x="148" y="31"/><use href="#glint" x="27" y="48"/>
+          <circle cx="139" cy="19" r="1.8"/><circle cx="154" cy="44" r="1.3"/>
+        </g>
+        <path fill="#d56a59" d="M147 73c-4-5-13-10-9-14q3-3 7 1c2-7 11-7 9 1-1 4-5 9-7 12Z"/>
+        <!-- Mother -->
+        <path fill="url(#hair)" d="M119 76C140 47 117 14 90 13 54 11 43 35 43 63 42 91 7 91 24 127 35 153 91 151 113 117Z"/>
+        <path d="M56 30C31 54 52 73 23 90Q6 101 16 119M120 36q19 27-7 49" fill="none" stroke="#482e40" stroke-width="1.6" stroke-linecap="round"/>
+        <path fill="#ea9770" d="M69 57q9 26-10 38l46 29-3-41Z"/>
+        <path fill="#c97057" d="M75 60q4 28 27 35l-1-17Z"/>
+        <path fill="url(#skin)" d="M65 57Q66 27 90 27q24 0 29 19c2 8-4 15-2 23q2 5-4 5c-6 9-7 15-15 14Q76 85 69 65C54 66 57 48 65 57"/>
+        <path fill="#40283b" d="M55 49Q63 7 97 20q25 5 24 31c-7-11-24-9-36-22q1 19-18 28l-4-4Z"/>
+        <path fill="none" stroke="#754353" stroke-width="1.35" stroke-linecap="round" d="M49 71q-3-34 20-46m-19 55C64 61 47 48 77 25m7-4q13 14 29 18"/>
+        <path fill="none" stroke="#442738" stroke-width="1.8" stroke-linecap="round" d="M87 45q5-2 10 4m-14 3q3 8 11 6m-10-4-2 1m26 8q3 4 7 1m-16 13q2 3 7 2"/>
+        <path fill="#df805f" d="M106 59q0 8-1 13l-5-2Z"/>
+        <ellipse cx="86" cy="66" rx="7" ry="3.5" transform="rotate(28 86 66)" fill="#e78665"/>
+        <circle cx="65" cy="66" r="3" fill="#ffe09d"/>
+        <ellipse cx="64" cy="72" rx="4" ry="6" fill="none" stroke="#ffdfa2" stroke-width="1.7"/>
+        <path fill="url(#robe)" d="M25 160q3-61 37-71 18 17 44 20l21 51Z"/>
+        <path d="M60 90q7 19 28 27M32 145q4-23 11-29" fill="none" stroke="#ed9778" stroke-width="1.3"/>
+        <!-- Infant and linen wrap -->
+        <g transform="rotate(-23 129 105)">
+          <path fill="#fff9ea" d="M96 103C100 58 166 66 162 110L156 156 70 147Z"/>
+          <path fill="#efcdb0" d="M101 109c-8-44 61-38 54 2l-14 14Z"/>
+          <path fill="#ffcca7" d="M106 98q5-20 23-18 18 2 20 19c7-1 6 10 0 10q-5 13-21 12-17-1-20-14c-6-1-8-9-2-9"/>
+          <path fill="#513140" d="M113 86q10-12 23-5c-6 2-9 7-18 8q3-2 3-4Z"/>
+          <path d="M114 99q3 4 7 0m11 0q3 4 7 0m-16 9q3 2 6 0" fill="none" stroke="#482a37" stroke-width="1.65" stroke-linecap="round"/>
+          <path d="M112 105h5m19 0h5" stroke="#f09b80" stroke-width="4" stroke-linecap="round"/>
+          <path fill="#e3d0b3" d="M89 101q30 23 70 25l-1 32H73Z"/>
+          <path fill="#fff6df" d="M159 104Q144 127 89 134l-17 24h87Z"/>
+          <path fill="none" d="M143 128q-8 7-27 11" stroke="#deb999" stroke-width="1.5"/>
+        </g>
+        <path fill="#f7ac83" d="M91 143q25-13 32-16c5-2 8 1 3 4l-6 4q8 1 16 0 10-2 9 3c8-1 5 5 1 7-4 8-16 11-32 12Z"/>
+        <path d="M145 138q-5 3-12 3m13 4-11 2" stroke="#c47759" stroke-width="1.2" stroke-linecap="round"/>
+        <path fill="url(#robe)" d="M35 160q-2-57 27-35 18 19 48 11l16 24Z"/>
+        <path d="M54 119Q73 135 98 133M104 140l9 20" fill="none" stroke="#f9b088" stroke-width="1.6"/>
+        <path fill="#ad4750" d="M133 160q23-15 33-35 8 18-2 35Z"/>
+        <use href="#sprig" transform="translate(6 184) rotate(18) scale(.82)" color="#713a4c"/>
+      </symbol>
+      <symbol id="baby-avatar" viewBox="98 71 64 64">
+        <use href="#family" width="210" height="160"/>
+      </symbol>
+      <symbol id="plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14"/>
+      </symbol>
+      <symbol id="milk-art" viewBox="0 0 115 90">
+        <g transform="rotate(34 54 43)">
+          <path d="M43 26Q41 20 48 16L49 10C50 1 61 2 62 10l1 6q7 4 5 10Z" fill="#f4b483"/>
+          <path d="M42 30Q42 34 38 40q-2 3-2 9v25q0 9 9 9h21q9 0 9-9V49q0-7-3-11l-4-8Z" fill="#ffebcf"/>
+          <path d="M36 54Q49 47 58 53T75 53v21q0 9-9 9H45q-9 0-9-9Z" fill="#fffaf2"/>
+          <rect x="34" y="23" width="43" height="11" rx="5.5" fill="#ee957e"/>
+          <path stroke="#914d4e" stroke-width="2.4" stroke-linecap="round" d="M37 46h8m-8 8h5m-5 8h8m-8 8h5"/>
+          <path fill="#db755e" d="M61 68c-16-11-3-17 0-10 5-8 15 0 0 10Z"/>
+        </g>
+        <g fill="#ffd6a0">
+          <use href="#glint" x="25" y="23"/><use href="#glint" x="87" y="61"/>
+          <circle cx="37" cy="13" r="2"/><circle cx="77" cy="75" r="1.6"/>
+        </g>
+      </symbol>
+      <symbol id="arc-art" viewBox="0 0 170 126">
+        <g fill="none" stroke="currentColor" stroke-width="1" opacity=".18">
+          <circle cx="15" cy="94" r="108"/><circle cx="15" cy="94" r="96"/><circle cx="15" cy="94" r="84"/>
+        </g>
+        <use href="#sprig" color="currentColor" transform="translate(19 139) rotate(39) scale(1.3)" opacity=".22"/>
+        <use href="#sprig" color="currentColor" transform="translate(10 130) rotate(2) scale(.95)" opacity=".18"/>
+        <g fill="currentColor"><use href="#glint" x="96" y="49"/><circle cx="85" cy="29" r="1.8"/></g>
+      </symbol>
+      <symbol id="mother-portrait" viewBox="0 0 72 72">
+        <circle cx="36" cy="36" r="36" fill="#ffe2c6"/>
+        <path fill="#50304a" d="M9 62C21 50 5 12 35 10s19 38 28 52Z"/>
+        <path fill="#b54d50" d="M8 72q4-21 28-21t28 21"/>
+        <path fill="#df8763" d="M30 41h12v14q-6 8-12 0Z"/>
+        <path fill="#ffc092" d="M21 31q9-1 12-13 4 9 18 12 0 20-15 20T21 31"/>
+        <path fill="none" stroke="#563146" stroke-linecap="round" stroke-width="2" d="M29 34v1m14-1v1m-10 7q3 3 6 0"/>
+        <path fill="#ffeea4" d="M21 39q5 8 0 8t0-8m30 0q5 8 0 8t0-8"/>
+      </symbol>
+      <symbol id="father-portrait" viewBox="0 0 72 72">
+        <circle cx="36" cy="36" r="36" fill="#d2e8de"/>
+        <path fill="#2e6762" d="M5 72q6-21 31-21t31 21"/>
+        <path fill="#b96c4e" d="M30 41h12v14q-6 8-12 0Z"/>
+        <path fill="#e49c70" d="M20 25q16-20 32 0v11q0 16-16 16T20 36Z"/>
+        <path fill="#402937" d="M19 33C11 7 36 4 46 12q11 0 6 21l-4-9q-2-7-9-3-6 3-15 2Zm1 2q3 8 9 5 7-5 14 0 7 3 9-6 0 19-16 19T20 35"/>
+        <path fill="none" stroke="#402937" stroke-width="2.5" stroke-linecap="round" d="M29 31v1m14-1v1"/>
+        <path fill="none" stroke="#ffdeba" stroke-width="1.6" stroke-linecap="round" d="M33 43q3 2 6 0"/>
+      </symbol>
+      <symbol id="grandmother-portrait" viewBox="0 0 72 72">
+        <circle cx="36" cy="36" r="36" fill="#e8ddf7"/>
+        <path fill="#6a5687" d="M7 72C22 52 6 10 36 10s15 44 29 62Z"/>
+        <path fill="#efb389" d="M20 31q12-2 16-12 7 10 16 10 0 22-16 22T20 31"/>
+        <path fill="#9179ac" d="M14 43q15 14 43 16l7 13H13Z"/>
+        <path fill="#564674" d="M57 43Q48 60 17 72h49Z"/>
+        <g stroke="#493349" stroke-width="1.5" fill="none">
+          <circle cx="29" cy="34" r="5.5"/><circle cx="43" cy="34" r="5.5"/>
+          <path d="M34 34h4M33 44q3 2 6 0M29 33v2m14-2v2"/>
+        </g>
+      </symbol>
+      <symbol id="bottle" viewBox="0 0 24 24">
+        <g transform="rotate(36 12 12)">
+          <path d="M8.3 6C8.4 4 10 4.6 10.4 2.7a1.65 1.65 0 0 1 3.2 0C14 4.6 15.6 4 15.7 6"/>
+          <rect x="6.9" y="6" width="10.2" height="3.3" rx="1.5" fill="currentColor" fill-opacity=".16"/>
+          <path d="m8.5 9.3-1.2 2a3 3 0 0 0-.4 1.5v7.1a2.3 2.3 0 0 0 2.3 2.3h5.6a2.3 2.3 0 0 0 2.3-2.3v-7.1a3 3 0 0 0-.4-1.5l-1.2-2M7 13h3m-3 3h2m-2 3h3"/>
+        </g>
+      </symbol>
+      <symbol id="nursing" viewBox="0 0 24 24">
+        <circle cx="10" cy="5.7" r="3.7"/>
+        <circle cx="18.4" cy="13.3" r="2.8"/>
+        <path d="M3 20v-4.2a6.4 6.4 0 0 1 10.8-4.6M6 15.6l3.5 3.1 5.2.3c1.9.2 1.9 3-.1 3H9.9a6 6 0 0 1-3.3-1L3 18.7M9 18.2q2.5-4.3 6.6-4.1M20 16q0 4.5-4.2 5.2"/>
+      </symbol>
+      <symbol id="check" viewBox="0 0 24 24">
+        <path d="m4.5 12.5 4.8 4.8L20 6.7"/>
+      </symbol>
+      <symbol id="moon" viewBox="0 0 24 24">
+        <path d="M20.8 14.7A9.4 9.4 0 0 1 9.3 3.2a9.4 9.4 0 1 0 11.5 11.5Z" fill="currentColor" fill-opacity=".09"/>
+        <path d="M17.6 2.2c.3 2.6 1.3 3.6 3.8 3.9-2.5.3-3.5 1.3-3.8 3.9-.4-2.6-1.4-3.6-3.9-3.9 2.5-.3 3.5-1.3 3.9-3.9Z" stroke-width="1.35"/>
+      </symbol>
+      <symbol id="diaper" viewBox="0 0 24 24">
+        <path d="M2.2 5.2A1.2 1.2 0 0 1 3.4 4h17.2a1.2 1.2 0 0 1 1.2 1.2v5.5c0 4.7-2.5 7.4-6.6 9.3H8.8c-4.1-1.9-6.6-4.6-6.6-9.3Z"/>
+        <path d="M2.3 12c4.2.6 6.2 3.3 6.6 8m12.8-8c-4.2.6-6.2 3.3-6.6 8M2.4 7.5h19.2M2.5 10h3.3M18.2 10h3.3"/>
+      </symbol>
+      <symbol id="mixed-feeding" viewBox="0 0 34 24">
+        <use href="#nursing" y="1" width="22" height="22"/>
+        <use href="#bottle" x="17" width="17" height="19"/>
+      </symbol>
+      <symbol id="wet" viewBox="0 0 24 24">
+        <path d="M12 2C9 7 5 10.8 5 15a7 7 0 0 0 14 0c0-4.2-4-8-7-13Z" fill="currentColor" fill-opacity=".08"/>
+        <path d="M8.5 15a3.4 3.4 0 0 0 2 3"/>
+      </symbol>
+      <symbol id="soiled" viewBox="0 0 24 24">
+        <path d="M5.8 20.5a3.3 3.3 0 0 1-.9-6.5A3.5 3.5 0 0 1 7 9a3.1 3.1 0 0 1 2.6-3.8q2.8-.6 1.9-3.1 5.9 1.8 5.1 6.7a3.6 3.6 0 0 1 2.5 5.3 3.3 3.3 0 0 1-.9 6.4ZM5 14h9m-7-5h5"/>
+      </symbol>
+      <symbol id="both-diaper" viewBox="0 0 34 24">
+        <use href="#wet" y="1" width="16" height="20"/>
+        <use href="#soiled" x="14" y="3" width="20" height="20"/>
+      </symbol>
+      <symbol id="synced" viewBox="0 0 24 24">
+        <path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13.5 1A4.5 4.5 0 0 1 18 19ZM9 13l2 2 4-4"/>
+      </symbol>
+      <symbol id="local-record" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="3"/>
+        <path d="M10 18h4"/>
+      </symbol>
+      <symbol id="wifi" viewBox="0 0 24 24">
+        <path d="M2 8a16 16 0 0 1 20 0M5.4 12a11 11 0 0 1 13.2 0M9 16a5 5 0 0 1 6 0"/>
+        <circle cx="12" cy="19.5" r="1.4" fill="currentColor" stroke="none"/>
+      </symbol>
+      <symbol id="wifi-off" viewBox="0 0 24 24">
+        <path d="m3 3 18 18M2 8q1.5-1.3 3-1.9M9 4.8Q16 3.4 22 8M5.4 12q2-1.8 4.6-2.2M14.5 10q2.2.4 4.1 2M9 16q2.4-1.8 5-.6"/>
+        <circle cx="12" cy="19.5" r="1.4" fill="currentColor" stroke="none"/>
+      </symbol>
+      <symbol id="pending-sync" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 7v5l3 2"/>
+      </symbol>
+      <symbol id="trash" viewBox="0 0 24 24">
+        <path d="M3 6h18M9 6V3h6v3M5 6l1 14a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1l1-14M10 10v7m4-7v7"/>
+      </symbol>
+      <symbol id="syncing" viewBox="0 0 24 24">
+        <path d="M4 10a8 8 0 0 1 14-3l2 3m0-5v5h-5M20 14a8 8 0 0 1-14 3l-2-3m0 5v-5h5"/>
+      </symbol>
+      <symbol id="sharing-icon" viewBox="0 0 24 24">
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M2 21v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v2M16 3.5a4 4 0 0 1 0 7.5m2 3a6 6 0 0 1 4 6v1"/>
+      </symbol>
+      <symbol id="caregiver-icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/>
+      </symbol>
+      <symbol id="shield" viewBox="0 0 24 24">
+        <path d="M12 2q4 3 9 4v5q0 7-9 11-9-4-9-11V6q5-1 9-4Z"/>
+        <path d="m8.5 12 2.5 2.5 5-5"/>
+      </symbol>
+      <symbol id="view-access" viewBox="0 0 24 24">
+        <path d="M2 12Q12-4 22 12 12 28 2 12Z"/><circle cx="12" cy="12" r="3"/>
+      </symbol>
+      <symbol id="log-access" viewBox="0 0 24 24">
+        <path d="M13 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M9 15l1-4 9-9 3 3-9 9-4 1Zm8-11 3 3"/>
+      </symbol>
+      <symbol id="history-icon" viewBox="0 0 24 24">
+        <rect x="4" y="3.5" width="16" height="18" rx="3"/><path d="M8 2v3m8-3v3M8 10h8m-8 4h8m-8 4h4"/>
+      </symbol>
+      <symbol id="settings-icon" viewBox="0 0 24 24">
+        <path d="m10 2-.7 2.5-2 .9-2.3-.9-2 3.6L5 10v4l-2 1.9 2 3.6 2.3-.9 2 .9L10 22h4l.7-2.5 2-.9 2.3.9 2-3.6-2-1.9v-4l2-1.9-2-3.6-2.3.9-2-.9L14 2Z"/>
+        <circle cx="12" cy="12" r="3.5"/>
+      </symbol>
+      <symbol id="bell" viewBox="0 0 24 24">
+        <path d="M5 10a7 7 0 0 1 14 0c0 5 2.5 5.5 2 7.5-.2.7-1 1-2 1H5c-1 0-1.8-.3-2-1C2.5 15.5 5 15 5 10Zm5 11a3 3 0 0 0 4 0M12 2v1"/>
+      </symbol>
+    </svg>
+
+    <div class="app">
+      <div class="home__scroll">
+        <header class="home-header">
+          <h1 class="brand" dir="ltr" lang="en">
+            <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+              <path fill="currentColor" d="M21 40C15 37 1 28 2 14 3 3 17 1 20 12c3 11-5 13 1 28Z"/>
+              <path fill="#de755a" d="M23 38C18 24 26 16 40 14 39 26 33 34 23 38Z"/>
+              <circle cx="29" cy="7" r="5.5" fill="#df855e"/>
+              <path d="M21 40Q20 25 9 17" stroke="var(--color-background)" stroke-width="2" fill="none"/>
+            </svg>
+            BabyCare
+          </h1>
+          <button class="btn btn--icon" type="button" aria-label="الإشعارات" data-screen="reminders">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#bell"/></svg>
+          </button>
+        </header>
+
+        <main id="app-content" class="app__content">
+          <p id="home-status" role="status" tabindex="-1"></p>
+          <p id="storage-warning" class="field-error" role="alert"></p>
+          <section class="card profile family-intro" aria-labelledby="baby-name">
+            <div>
+              <div class="profile__identity">
+                <h2 id="baby-name"></h2>
+                <span></span>
+              </div>
+              <p>أهلاً بكِ، كيف حال <bdi data-baby></bdi> اليوم؟</p>
+            </div>
+            <svg class="family-art" viewBox="0 0 210 160" aria-hidden="true"><use href="#family"/></svg>
+          </section>
+
+          <section class="card connection" aria-label="حالة الاتصال والمزامنة التجريبية">
+            <div class="connection__network">
+              <svg class="icon" aria-hidden="true"><use href="#wifi"/></svg>
+              <strong data-connection="network"></strong>
+            </div>
+            <div class="connection__sync">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#synced"/>
+              </svg>
+              <span data-connection="summary"></span>
+            </div>
+            <p data-connection="support" hidden>يمكنكِ متابعة تسجيل الرعاية دون اتصال.</p>
+            <p data-connection="last">آخر مزامنة: <span></span></p>
+            <p data-connection="count">عدد السجلات بانتظار المزامنة: <strong></strong></p>
+            <p data-connection="notice"></p>
+          </section>
+
+          <section class="card" id="draft-recovery" aria-labelledby="draft-heading" hidden>
+            <h2 id="draft-heading">لديكِ تسجيل غير مكتمل</h2>
+            <div id="draft-list"></div>
+          </section>
+
+          <section class="logging-section" aria-labelledby="logging-title">
+            <h2 id="logging-title">تسجيل سريع</h2>
+            <div class="quick-log">
+              <button class="btn feeding" type="button" data-screen="feeding">
+                <svg class="milk-art" aria-hidden="true"><use href="#milk-art"/></svg>
+                <span>تسجيل رضاعة</span>
+                <svg class="icon quick-plus" aria-hidden="true"><use href="#plus"/></svg>
+              </button>
+              <button class="btn sleep" type="button" data-screen="sleep">
+                <svg class="icon care-icon" aria-hidden="true"><use href="#moon"/></svg>
+                <span>تسجيل نوم</span>
+                <svg class="icon quick-plus" aria-hidden="true"><use href="#plus"/></svg>
+              </button>
+              <button class="btn diaper" type="button" data-screen="diaper">
+                <svg class="icon care-icon" aria-hidden="true"><use href="#diaper"/></svg>
+                <span>تغيير حفاض</span>
+                <svg class="icon quick-plus" aria-hidden="true"><use href="#plus"/></svg>
+              </button>
+            </div>
+          </section>
+
+          <section class="summary-section" aria-labelledby="summary-title">
+            <h2 id="summary-title">ملخص اليوم</h2>
+            <div class="summary">
+              <article class="card activity feeding">
+                <h3><svg class="icon care-icon" aria-hidden="true"><use href="#bottle"/></svg>الرضاعة</h3>
+                <p><span class="activity-label">آخر رضعة:</span> <span data-latest="feeding"></span></p>
+              </article>
+              <article class="card activity sleep">
+                <h3><svg class="icon care-icon" aria-hidden="true"><use href="#moon"/></svg>النوم</h3>
+                <p><span class="activity-label">آخر نوم:</span> <span data-latest="sleep"></span></p>
+              </article>
+              <article class="card activity diaper">
+                <h3><svg class="icon care-icon" aria-hidden="true"><use href="#diaper"/></svg>الحفاض</h3>
+                <p><span class="activity-label">آخر تغيير حفاض:</span> <span data-latest="diaper"></span></p>
+              </article>
+            </div>
+          </section>
+
+          <aside class="card reminder" aria-labelledby="next-reminder">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#bell"/></svg>
+            <div>
+              <h2 id="next-reminder">التذكير القادم</h2>
+              <p id="upcoming-reminder"></p>
+            </div>
+            <button class="btn btn--primary" type="button" data-screen="reminders">عرض التذكيرات</button>
+          </aside>
+        </main>
+      </div>
+
+      <template id="draft-item">
+        <article class="draft-item">
+          <div class="draft-details">
+            <svg class="icon care-icon" aria-hidden="true"><use/></svg>
+            <div>
+              <h3></h3>
+              <time></time>
+            </div>
+          </div>
+          <div class="draft-actions">
+            <button type="button" class="btn btn--primary resume-draft">
+              <svg class="icon" aria-hidden="true"><use href="#log-access"/></svg>
+              متابعة التسجيل
+            </button>
+            <button type="button" class="btn delete-draft" aria-haspopup="dialog">
+              <svg class="icon" aria-hidden="true"><use href="#trash"/></svg>
+              حذف المسودة
+            </button>
+          </div>
+        </article>
+      </template>
+
+      <div id="care-history" class="history-scroll" hidden>
+        <header class="log-header">
+          <button class="btn btn--icon" type="button" id="history-back" aria-label="العودة إلى الرئيسية">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <h1 tabindex="-1">سجل الرعاية</h1>
+          <svg class="icon history-icon" aria-hidden="true"><use href="#history-icon"/></svg>
+            <svg class="header-art" aria-hidden="true"><use href="#arc-art"/></svg>
+        </header>
+        <main class="app__content">
+          <!-- The shared compact profile and connection card are inserted here. -->
+          <div class="history-controls">
+            <div class="card history-date">
+              <button class="btn btn--icon" type="button" data-days="-1" aria-label="اليوم السابق">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+              </button>
+              <label class="date-picker" for="history-date">
+                <span class="date-caption">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="16" rx="3"/>
+                    <path d="M7 3v4m10-4v4M3 10h18"/>
+                  </svg>
+                  التاريخ
+                </span>
+                <span id="date-text" aria-hidden="true"></span>
+                <input type="date" id="history-date" required>
+              </label>
+              <button class="btn btn--icon" type="button" data-days="1" aria-label="اليوم التالي">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+              </button>
+            </div>
+            <div class="history-filters" role="group" aria-label="تصفية حسب النشاط">
+              <button class="btn" type="button" data-filter="all" aria-pressed="true">الكل</button>
+              <button class="btn" type="button" data-filter="feeding" aria-pressed="false">الرضاعة</button>
+              <button class="btn" type="button" data-filter="sleep" aria-pressed="false">النوم</button>
+              <button class="btn" type="button" data-filter="diaper" aria-pressed="false">الحفاض</button>
+            </div>
+          </div>
+          <section aria-label="سجلات الرعاية">
+            <p id="history-feedback" role="status"></p>
+            <div id="history-records"></div>
+          </section>
+        </main>
+      </div>
+
+      <template id="history-card">
+        <article class="card record">
+          <div class="record-summary">
+            <svg class="icon care-icon" aria-hidden="true"><use/></svg>
+            <div>
+              <h2></h2>
+              <p class="record-detail"></p>
+            </div>
+            <time class="record-when">
+              <strong></strong>
+              <span></span>
+            </time>
+          </div>
+          <div class="record-sleep" hidden>
+            <p>وقت بداية النوم: <time></time></p>
+            <p>وقت الاستيقاظ: <time></time></p>
+          </div>
+          <p class="record-notes" hidden></p>
+          <footer>
+            <span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <use href="#caregiver-icon"/>
+              </svg>
+              <span class="record-caregiver"></span>
+            </span>
+            <span class="record-sync">
+              <svg class="icon" aria-hidden="true"><use/></svg>
+              <span></span>
+            </span>
+          </footer>
+        </article>
+      </template>
+
+      <div id="shared-care" class="sharing-scroll" hidden>
+        <header class="log-header">
+          <button class="btn btn--icon" type="button" id="sharing-back" aria-label="العودة إلى الرئيسية">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <h1 tabindex="-1">مشاركة الرعاية</h1>
+          <svg class="icon history-icon" aria-hidden="true"><use href="#sharing-icon"/></svg>
+            <svg class="header-art" aria-hidden="true"><use href="#arc-art"/></svg>
+        </header>
+        <main class="app__content">
+          <p class="card shared-warning" hidden>قد لا تتضمن السجلات آخر تحديثات مقدمي الرعاية الآخرين بسبب انقطاع الاتصال.</p>
+          <section aria-labelledby="caregivers-heading">
+            <h2 id="caregivers-heading">مقدمو الرعاية</h2>
+            <p class="sharing-intro">تابعي رعاية <bdi data-baby></bdi> ونسّقي الأنشطة اليومية مع أفراد عائلتكِ بسهولة.</p>
+            <ul id="caregivers"></ul>
+            <p id="caregiver-feedback" role="status"></p>
+            <button type="button" class="btn btn--primary" id="add-caregiver" aria-haspopup="dialog">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
+              إضافة مقدم رعاية
+            </button>
+          </section>
+          <aside class="card sharing-privacy">
+            <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
+            <div>
+              <p>خصوصية معلومات طفلكِ مهمة. يمكنكِ تحديد صلاحيات مقدمي الرعاية.</p>
+              <strong>المشاركة والصلاحيات تجريبية فقط، ولا يُمنح أي شخص وصولاً فعلياً.</strong>
+            </div>
+          </aside>
+          <section aria-labelledby="shared-activities-heading">
+            <h2 id="shared-activities-heading">آخر أنشطة الرعاية</h2>
+            <div id="shared-activities"></div>
+            <button type="button" class="btn btn--secondary" id="view-history">
+              <svg class="icon" aria-hidden="true"><use href="#history-icon"/></svg>
+              عرض سجل الرعاية
+            </button>
+          </section>
+        </main>
+      </div>
+
+      <template id="caregiver-card">
+        <li class="card caregiver">
+          <svg class="caregiver-avatar" viewBox="0 0 72 72" aria-hidden="true">
+            <use href="#mother-portrait"/><use href="#father-portrait"/><use href="#grandmother-portrait"/>
+            <use class="icon" href="#caregiver-icon" x="16" y="16" width="40" height="40"/>
+          </svg>
+          <div>
+            <div class="caregiver-name"><bdi></bdi><span hidden>أنتِ</span></div>
+            <p class="caregiver-role" dir="auto"></p>
+          </div>
+          <div class="caregiver-access">
+            <svg class="icon" aria-hidden="true"><use/></svg>
+            <span></span>
+          </div>
+        </li>
+      </template>
+
+      <dialog id="caregiver-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-note">
+        <form id="caregiver-form" novalidate autocomplete="off">
+          <header>
+            <h2 id="dialog-title">إضافة مقدم رعاية</h2>
+            <button class="btn btn--icon" type="button" aria-label="إغلاق">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </header>
+          <p id="dialog-note">هذه إضافة تجريبية فقط. لن تُرسل دعوة ولن تُشارك أي بيانات.</p>
+          <div class="field">
+            <label class="field__label" for="caregiver-name">الاسم</label>
+            <input id="caregiver-name" class="field__control" name="caregiverName" required autofocus aria-describedby="caregiver-name-error">
+            <p id="caregiver-name-error" class="field-error" hidden>يرجى إدخال الاسم.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="caregiver-role">صلة القرابة</label>
+            <input id="caregiver-role" class="field__control" name="relationship" required aria-describedby="caregiver-role-error">
+            <p id="caregiver-role-error" class="field-error" hidden>يرجى إدخال صلة القرابة.</p>
+          </div>
+          <fieldset>
+            <legend class="field__label">صلاحيات الوصول</legend>
+            <label>
+              <input type="radio" name="access" value="view" required aria-describedby="access-error">
+              عرض السجلات فقط
+            </label>
+            <label>
+              <input type="radio" name="access" value="log" required aria-describedby="access-error">
+              عرض وتسجيل الأنشطة
+            </label>
+            <p id="access-error" class="field-error" hidden>يرجى اختيار صلاحيات الوصول.</p>
+          </fieldset>
+          <div class="log-actions">
+            <button class="btn btn--primary" type="submit">إضافة</button>
+            <button class="btn btn--secondary" type="button">إلغاء</button>
+          </div>
+        </form>
+      </dialog>
+
+      <div id="reminders" class="reminders-scroll" hidden>
+        <header class="log-header">
+          <button class="btn btn--icon" type="button" id="reminders-back" aria-label="العودة إلى الرئيسية">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <h1 tabindex="-1">التذكيرات</h1>
+          <svg class="icon history-icon" aria-hidden="true"><use href="#bell"/></svg>
+            <svg class="header-art" aria-hidden="true"><use href="#arc-art"/></svg>
+        </header>
+        <main class="app__content">
+          <p class="reminders-intro">نظّمي تذكيرات <bdi data-baby></bdi> بما يناسب روتينكِ اليومي.</p>
+          <section aria-labelledby="reminders-heading">
+            <h2 id="reminders-heading">تذكيراتي</h2>
+            <ul id="reminder-list"></ul>
+            <p id="reminder-empty" hidden>لا توجد تذكيرات حالياً.</p>
+            <p id="reminder-feedback" role="status"></p>
+            <button class="btn btn--primary" id="add-reminder" type="button" aria-haspopup="dialog">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>
+              إضافة تذكير
+            </button>
+          </section>
+          <aside class="card sharing-privacy">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/>
+            </svg>
+            <div>
+              <p>يمكنكِ تعديل التذكيرات أو إيقافها في أي وقت بما يناسب احتياجاتكِ.</p>
+              <strong>التذكيرات تجريبية فقط، ولن تصلكِ إشعارات فعلية.</strong>
+            </div>
+          </aside>
+        </main>
+      </div>
+
+      <template id="reminder-card">
+        <li class="card reminder-item">
+          <div class="reminder-details">
+            <svg class="icon care-icon" aria-hidden="true"><use/></svg>
+            <div>
+              <h3 dir="auto"></h3>
+              <p><time></time> · <span></span></p>
+            </div>
+            <button class="btn switch-control" type="button" role="switch">
+              <span class="switch-track" aria-hidden="true"></span>
+              <span class="switch-status"></span>
+            </button>
+          </div>
+          <div class="reminder-tools">
+            <button class="btn edit-reminder" type="button" aria-haspopup="dialog">
+              <svg class="icon" aria-hidden="true"><use href="#log-access"/></svg>
+              تعديل
+            </button>
+            <button class="btn delete-reminder" type="button" aria-haspopup="dialog">
+              <svg class="icon" aria-hidden="true"><use href="#trash"/></svg>
+              حذف
+            </button>
+          </div>
+        </li>
+      </template>
+
+      <dialog id="reminder-dialog" aria-labelledby="reminder-dialog-title">
+        <form id="reminder-form" novalidate autocomplete="off">
+          <header>
+            <h2 id="reminder-dialog-title">إضافة تذكير</h2>
+            <button class="btn btn--icon" type="button" aria-label="إغلاق">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </header>
+          <div class="field">
+            <label class="field__label" for="reminder-name">اسم التذكير</label>
+            <input class="field__control" id="reminder-name" name="titleText" required autofocus aria-describedby="reminder-name-error">
+            <p id="reminder-name-error" class="field-error" hidden>يرجى إدخال اسم التذكير.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="reminder-type">نوع التذكير</label>
+            <select class="field__control" id="reminder-type" name="activity" required aria-describedby="reminder-type-error">
+              <option value="">اختاري نوع التذكير</option>
+              <option value="feeding">الرضاعة</option>
+              <option value="sleep">النوم</option>
+              <option value="diaper">تغيير الحفاض</option>
+              <option value="other">أخرى</option>
+            </select>
+            <p id="reminder-type-error" class="field-error" hidden>يرجى اختيار نوع التذكير.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="reminder-time">وقت التذكير</label>
+            <input class="field__control" id="reminder-time" name="time" type="time" required aria-describedby="reminder-time-error">
+            <p id="reminder-time-error" class="field-error" hidden>يرجى إدخال وقت التذكير.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="reminder-repeat">التكرار</label>
+            <select class="field__control" id="reminder-repeat" name="repeat" required aria-describedby="repeat-error">
+              <option value="">اختاري التكرار</option>
+              <option value="once">مرة واحدة</option>
+              <option value="daily">يومياً</option>
+              <option value="weekly">أسبوعياً</option>
+            </select>
+            <p id="repeat-error" class="field-error" hidden>يرجى اختيار التكرار.</p>
+            <p id="repeat-hint" aria-live="polite"></p>
+          </div>
+          <div class="log-actions">
+            <button class="btn btn--primary" type="submit">حفظ التذكير</button>
+            <button class="btn btn--secondary" type="button">إلغاء</button>
+          </div>
+        </form>
+      </dialog>
+
+      <dialog id="delete-dialog" aria-labelledby="delete-question" aria-describedby="delete-title">
+        <form method="dialog">
+          <h2 id="delete-question">هل تريدين حذف هذا التذكير؟</h2>
+          <p id="delete-title" dir="auto"></p>
+          <div class="log-actions">
+            <button class="btn confirm-delete" value="delete">حذف</button>
+            <button class="btn btn--secondary" value="cancel" autofocus>إلغاء</button>
+          </div>
+        </form>
+      </dialog>
+
+      <dialog id="draft-dialog" aria-labelledby="draft-question" aria-describedby="draft-title">
+        <form method="dialog">
+          <h2 id="draft-question">هل تريدين حذف هذه المسودة؟ لن تتمكني من استعادتها بعد الحذف.</h2>
+          <p id="draft-title"></p>
+          <div class="log-actions">
+            <button class="btn confirm-delete" value="delete">حذف المسودة</button>
+            <button class="btn btn--secondary" value="cancel" autofocus>إلغاء</button>
+          </div>
+        </form>
+      </dialog>
+
+      <div id="settings" class="settings-scroll" hidden>
+        <header class="log-header">
+          <button class="btn btn--icon" type="button" id="settings-back" aria-label="العودة إلى الرئيسية">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <h1 tabindex="-1">الإعدادات</h1>
+          <svg class="icon history-icon" aria-hidden="true"><use href="#settings-icon"/></svg>
+            <svg class="header-art" aria-hidden="true"><use href="#arc-art"/></svg>
+        </header>
+        <main class="app__content">
+          <section aria-labelledby="accessibility-title">
+            <h2 id="accessibility-title">إمكانية الوصول</h2>
+            <p class="settings-description">خصّصي طريقة عرض التطبيق بما يناسب احتياجاتكِ.</p>
+            <div class="settings-list">
+              <div class="card setting-row">
+                <svg class="icon setting-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 14A9.5 9.5 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z"/>
+                  <path d="M17 3v5m-2.5-2.5h5"/>
+                </svg>
+                <div>
+                  <h3 id="night-title">الوضع الليلي</h3>
+                  <p id="night-help">عرض مريح للعين أثناء الاستخدام ليلاً.</p>
+                </div>
+                <button class="btn switch-control" type="button" role="switch" data-preference="night"
+                  aria-checked="false" aria-labelledby="night-title" aria-describedby="night-help">
+                  <span class="switch-track" aria-hidden="true"></span>
+                  <span class="switch-status">متوقف</span>
+                </button>
+              </div>
+              <div class="card">
+                <div class="setting-row">
+                  <svg class="icon setting-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m2 19 5-14h2l5 14M4 14h8m3-3c8-3 7 1 7 8m0-5c-9-1-7 9 0 4"/>
+                  </svg>
+                  <div>
+                    <h3 id="size-title">حجم النص</h3>
+                    <p id="size-help">اختاري حجم النص الأنسب لكِ.</p>
+                  </div>
+                </div>
+                <div class="size-options" role="radiogroup" aria-labelledby="size-title" aria-describedby="size-help">
+                  <label><input type="radio" name="text-size" value="normal" checked><span class="btn">عادي</span></label>
+                  <label><input type="radio" name="text-size" value="large"><span class="btn">كبير</span></label>
+                  <label><input type="radio" name="text-size" value="largest"><span class="btn">كبير جداً</span></label>
+                </div>
+              </div>
+              <div class="card setting-row">
+                <svg class="icon setting-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 0 0 18Z"/>
+                </svg>
+                <div>
+                  <h3 id="contrast-title">التباين العالي</h3>
+                  <p id="contrast-help">زيادة وضوح النصوص والعناصر لتسهيل القراءة.</p>
+                </div>
+                <button class="btn switch-control" type="button" role="switch" data-preference="contrast"
+                  aria-checked="false" aria-labelledby="contrast-title" aria-describedby="contrast-help">
+                  <span class="switch-track" aria-hidden="true"></span>
+                  <span class="switch-status">متوقف</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="card display-preview" aria-labelledby="preview-title">
+            <svg class="preview-art" aria-hidden="true"><use href="#arc-art"/></svg>
+            <div>
+              <h2 id="preview-title">معاينة العرض</h2>
+              <p>رعاية <bdi data-baby></bdi> أصبحت أسهل.</p>
+            </div>
+            <button id="preview-button" class="btn btn--primary" type="button" aria-describedby="preview-title">زر تجريبي</button>
+            <p id="preview-message" role="status"></p>
+          </section>
+          <div>
+            <button id="reset-settings" class="btn btn--secondary" type="button">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/>
+              </svg>
+              استعادة الإعدادات الافتراضية
+            </button>
+            <p id="settings-feedback" role="status"></p>
+          </div>
+          <section class="card connection-test" aria-labelledby="connection-test-title">
+            <h2 id="connection-test-title">اختبار الاتصال – وضع تجريبي</h2>
+            <p id="browser-state" class="settings-description"></p>
+            <div class="connection-options" role="group" aria-labelledby="connection-test-title" aria-describedby="connection-help">
+              <button type="button" class="btn btn--secondary" data-simulate="online" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#wifi"/></svg>
+                محاكاة الاتصال بالإنترنت
+              </button>
+              <button type="button" class="btn btn--secondary" data-simulate="offline" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#wifi-off"/></svg>
+                محاكاة انقطاع الإنترنت
+              </button>
+            </div>
+            <p id="connection-help" class="settings-description">اضغطي على الخيار المحدد مجدداً للعودة إلى حالة المتصفح. المزامنة تجريبية ولا تُرسل أي بيانات.</p>
+            <p id="test-status"></p>
+          </section>
+          <section class="card setting-row language-info">
+            <svg class="icon setting-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>
+            </svg>
+            <h2>اللغة</h2>
+            <span>العربية</span>
+          </section>
+          <section class="card about-app">
+            <h2>عن <bdi lang="en">BabyCare</bdi></h2>
+            <p>صُمّم <bdi lang="en">BabyCare</bdi> لدعم الأمهات ومقدمي الرعاية وتسهيل متابعة رعاية الأطفال اليومية.</p>
+            <p>نموذج أولي تفاعلي – الإصدار 1.0</p>
+          </section>
+        </main>
+      </div>
+
+      <p id="connection-status" class="visually-hidden" role="status" aria-atomic="true"></p>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <button class="nav__item" type="button" data-screen="home" aria-current="page">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m3 10 8-6.8a1.5 1.5 0 0 1 2 0l8 6.8v9a2 2 0 0 1-2 2h-4.5v-6a1 1 0 0 0-1-1h-3a1 1 0 0 0-1 1v6H5a2 2 0 0 1-2-2Z"/>
+          </svg>
+          الرئيسية
+        </button>
+        <button class="nav__item" type="button" data-screen="history">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#history-icon"/>
+          </svg>
+          سجل الرعاية
+        </button>
+        <button class="nav__item" type="button" data-screen="sharing">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#sharing-icon"/>
+          </svg>
+          مشاركة الرعاية
+        </button>
+        <button class="nav__item" type="button" data-screen="settings">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#settings-icon"/>
+          </svg>
+          الإعدادات
+        </button>
+      </nav>
+
+      <template id="log-option">
+        <label>
+          <input type="radio" name="type" required aria-describedby="type-error">
+          <span class="card">
+            <svg class="icon care-icon" aria-hidden="true"><use/></svg>
+            <span class="option-label"></span>
+            <svg class="icon selection-mark" aria-hidden="true"><use href="#check"/></svg>
+          </span>
+        </label>
+      </template>
+
+      <form id="log-form" hidden novalidate autocomplete="off">
+        <div class="log-scroll">
+          <header class="log-header">
+            <button class="btn btn--icon" type="button" id="log-back" aria-label="العودة إلى الرئيسية">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            <h1 id="log-title" tabindex="-1"></h1>
+            <svg class="icon care-icon" aria-hidden="true"><use/></svg>
+            <svg class="header-art" aria-hidden="true"><use href="#arc-art"/></svg>
+          </header>
+
+          <main class="app__content">
+            <section class="card profile profile--compact" aria-labelledby="log-baby">
+              <div class="profile__identity">
+                <h2 id="log-baby"></h2>
+                <span></span>
+              </div>
+              <svg class="profile__avatar" viewBox="0 0 64 64" aria-hidden="true">
+                <use href="#baby-avatar"/>
+              </svg>
+            </section>
+
+            <fieldset class="log-types">
+              <legend class="field__label"><span id="type-label"></span> <span aria-hidden="true">*</span></legend>
+              <div class="log-options"></div>
+              <p class="field-error" id="type-error" hidden></p>
+            </fieldset>
+
+            <div class="log-entry">
+              <div class="field time-field">
+                <label class="field__label" for="log-time"><span id="time-label"></span> <span aria-hidden="true">*</span></label>
+                <input class="field__control" id="log-time" name="time" type="time" required aria-describedby="time-error">
+                <p class="field-error" id="time-error" hidden></p>
+              </div>
+
+              <div class="sleep-fields" hidden>
+                <div class="field">
+                  <label class="field__label" for="sleep-start">وقت بداية النوم <span aria-hidden="true">*</span></label>
+                  <input class="field__control" id="sleep-start" name="start" type="datetime-local" required aria-describedby="sleep-error">
+                </div>
+                <div class="field">
+                  <label class="field__label" for="sleep-end">وقت الاستيقاظ <span aria-hidden="true">*</span></label>
+                  <input class="field__control" id="sleep-end" name="end" type="datetime-local" required aria-describedby="sleep-error">
+                  <p class="field-error" id="sleep-error" hidden>يرجى التأكد من وقت بداية النوم ووقت الاستيقاظ.</p>
+                </div>
+                <div class="sleep-duration card">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/>
+                  </svg>
+                  <label for="sleep-duration">مدة النوم</label>
+                  <output id="sleep-duration" for="sleep-start sleep-end" aria-live="polite">—</output>
+                </div>
+              </div>
+
+              <div class="feeding-measures" hidden>
+                <div class="field" hidden>
+                  <label class="field__label" for="feeding-duration">مدة الرضاعة (بالدقائق) <span aria-hidden="true">*</span></label>
+                  <input class="field__control" id="feeding-duration" name="duration" inputmode="numeric" required disabled aria-describedby="duration-error">
+                  <p class="field-error" id="duration-error" hidden>يرجى إدخال مدة رضاعة صحيحة.</p>
+                </div>
+                <div class="field" hidden>
+                  <label class="field__label" for="feeding-quantity">كمية الحليب (مل) <span aria-hidden="true">*</span></label>
+                  <input class="field__control" id="feeding-quantity" name="quantity" inputmode="numeric" required disabled aria-describedby="quantity-error">
+                  <p class="field-error" id="quantity-error" hidden>يرجى إدخال كمية حليب صحيحة.</p>
+                </div>
+              </div>
+
+              <div class="field notes-field">
+                <label class="field__label" for="log-notes">ملاحظات <span class="optional">(اختياري)</span></label>
+                <textarea class="field__control" id="log-notes" name="notes" rows="2"></textarea>
+              </div>
+            </div>
+          </main>
+        </div>
+
+        <footer class="log-footer">
+          <p id="log-status" role="status" aria-atomic="true"></p>
+          <div class="log-actions">
+            <button type="submit" class="btn btn--primary">
+              <svg class="icon" aria-hidden="true"><use href="#check"/></svg>
+              <span id="save-label"></span>
+            </button>
+            <button type="submit" class="btn btn--secondary" value="draft">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 3h12l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 1-2ZM8 3v6h7V3M7 21v-8h10v8"/>
+              </svg>
+              حفظ كمسودة
+            </button>
+          </div>
+        </footer>
+      </form>
+    </div>
+  </body>
+</html>
